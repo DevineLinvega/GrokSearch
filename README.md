@@ -272,3 +272,13 @@ A: 在 Claude 对话中说"显示 grok-search 配置信息"，将自动测试 AP
 
 [![Star History Chart](https://api.star-history.com/svg?repos=GuDaStudio/GrokSearch&type=date&legend=top-left)](https://www.star-history.com/#GuDaStudio/GrokSearch&type=date&legend=top-left)
 </div>
+
+
+## 📎 Limitation
+Retrieval quality depends on document source.
+Content may contain factual errors, verify important information manually.
+## 🤝 Contribute
+Submit documents, prompts and bugfixes via PR.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
